@@ -1,0 +1,4 @@
+-create index.html(interactive map, table of contents)
+-states(all 51) : location, population, criminal law, capitals, ...
+-basic information about the US
+-criminals law
